@@ -1,12 +1,24 @@
- <a href="https://api.jiangcheng.site/">
-      <img src="https://api.asukaforever.cc/api/counter?name=asukacc_github&theme=asoul" height="100" style="display: block; margin: 0 auto;">
-    </a>
+<p align="center">
+  <a href="https://github.com/AsukaCC"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-hero-light.svg" />
+    <img alt="JiangCheng (@AsukaCC) — Crafting restrained interfaces & lightweight systems" src="./assets/bento-hero-light.svg" width="100%" />
+  </picture></a>
+  <a href="https://github.com/AsukaCC?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-stack-light.svg" />
+    <img alt="Tech Stack — Frontend & UI, Systems & Core, Data & Infra" src="./assets/bento-stack-light.svg" width="100%" />
+  </picture></a>
+</p>
 
-<picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/AsukaCC/AsukaCC/blob/output/github-contribution-grid-snake-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="https://github.com/AsukaCC/AsukaCC/blob/output/github-contribution-grid-snake.svg" />
-   <img alt="github contribution grid snake animation" src="https://github.com/AsukaCC/AsukaCC/blob/output/github-contribution-grid-snake.svg">
-</picture>
-
-
-_generated with [Platane/snk](https://github.com/Platane/snk)_
+<p align="center">
+  <a href="https://github.com/AsukaCC?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repos-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-repos-light.svg" />
+    <img alt="Explore Repositories" src="./assets/pill-repos-light.svg" height="34" />
+  </picture></a>&nbsp;&nbsp;<a href="mailto:plutavian@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-mail-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-mail-light.svg" />
+    <img alt="Email plutavian@gmail.com" src="./assets/pill-mail-light.svg" height="34" />
+  </picture></a>
+</p>
